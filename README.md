@@ -1,12 +1,13 @@
- Simple Calculator 🧮
+**Simple Calculator 🧮**
 
 A simple and user-friendly calculator built with **HTML, CSS, and JavaScript**.
 
-🔗 Live Demo
+**Live Demo**
 
-👉 (https://gleaming-hotteok-f15503.netlify.app)
+ (https://gleaming-hotteok-f15503.netlify.app)
 
- 📌 About the Project
+ 
+**About the Project**
 
 This project is a basic calculator that allows users to perform common mathematical operations directly in their browser.
 
